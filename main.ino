@@ -31,7 +31,7 @@ MFRC522 rfid(SS_PIN, RST_PIN);
 #define WIFI_PASSWORD "1234"
 
 // ---------------- Global Variables ----------------
-String apikey = "dcZrym";
+String apikey = "xxxxxxxxxxxxxxxxx";
 String perangkat = "1";
 
 unsigned long previousMillis = 0;
